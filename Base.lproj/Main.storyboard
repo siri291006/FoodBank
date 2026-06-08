@@ -1,0 +1,1809 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Uax-5v-HKj">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="UIMenu" message="Requires Xcode 11 or later." minToolsVersion="11.0" requiredIntegratedClassName="UICommandDiff"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="fb5" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="UserName" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ubh-Sk-qKr">
+                                <rect key="frame" x="33" y="252" width="81" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="BhE-AC-i3A">
+                                <rect key="frame" x="33" y="281" width="326" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" enablesReturnKeyAutomatically="YES"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Password" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dv9-Dk-Jqd">
+                                <rect key="frame" x="34" y="323" width="74" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Organic_food_house_logo_vector_image_on_VectorStock-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="RWY-b8-1ua">
+                                <rect key="frame" x="55" y="65" width="286" height="202"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RSd-fL-eJ4">
+                                <rect key="frame" x="34" y="407" width="325" height="30"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.89080255681818177" green="0.81868596035301155" blue="0.86073370840204388" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.61237373737373735" green="0.35989998596781547" blue="0.090380561011303734" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="login"/>
+                                <connections>
+                                    <action selector="loginButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="7jW-4q-qmJ"/>
+                                    <segue destination="MSP-5J-MIM" kind="show" identifier="nextpage" id="Ut2-5S-G4N"/>
+                                </connections>
+                            </button>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Efy-5R-BSq">
+                                <rect key="frame" x="33" y="352" width="326" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" enablesReturnKeyAutomatically="YES" secureTextEntry="YES"/>
+                            </textField>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.86915407879183992" green="0.80307773220141498" blue="0.81207164612772653" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="rKE-LR-H7A"/>
+                    <connections>
+                        <outlet property="login" destination="RSd-fL-eJ4" id="0aM-Bu-GFH"/>
+                        <outlet property="passwordText" destination="Efy-5R-BSq" id="OVX-gc-cTk"/>
+                        <outlet property="usernameText" destination="BhE-AC-i3A" id="EX5-q4-ekZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1944.2748091603053" y="10.563380281690142"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="M66-ab-xVl">
+            <objects>
+                <viewController id="MSP-5J-MIM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="QrJ-sb-9Zx">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Food_bank-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="Rfc-dd-P21">
+                                <rect key="frame" x="36" y="75" width="320" height="233"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xVG-Rl-LlK">
+                                <rect key="frame" x="35" y="369" width="320" height="38"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.12984204290000001" green="0.12984612579999999" blue="0.12984395030000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Indian"/>
+                                <connections>
+                                    <segue destination="QM9-9o-KBl" kind="show" id="ocN-hl-SA2"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="khR-0X-Fuh">
+                                <rect key="frame" x="35" y="420" width="321" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Japanese"/>
+                                <connections>
+                                    <segue destination="rKV-i8-l4w" kind="show" id="D18-wm-gGX"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="NFV-SG-a5O">
+                                <rect key="frame" x="35" y="470" width="321" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Korean"/>
+                                <connections>
+                                    <segue destination="Pmm-uk-mqQ" kind="show" id="z9C-hr-ihP"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GuT-df-Vbc">
+                                <rect key="frame" x="167" y="316" width="0.0" height="0.0"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="What do you feel like eating today??" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VVZ-vd-0qR">
+                                <rect key="frame" x="36" y="333" width="289" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="f67-oA-Xqg"/>
+                        <color key="backgroundColor" red="1" green="0.92693749654741442" blue="0.90477645423860087" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="pH8-uU-s1y"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4qn-kP-6cU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2761.0687022900761" y="10.563380281690142"/>
+        </scene>
+        <!--Teriyaki Chicken-->
+        <scene sceneID="gEg-Sx-t4g">
+            <objects>
+                <viewController id="uAj-Kk-g88" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="UT6-C5-Lmk">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="d3J-6q-E9P">
+                                <rect key="frame" x="29" y="169" width="200" height="190"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7607843876" green="0.76470589639999997" blue="0.89411771299999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">4 boneless chicken thighs or breasts
+
+1 tbsp vegetable oil
+
+Teriyaki Sauce: ¼ cup soy sauce, 2 tbsp mirin, 2 tbsp sugar (or honey), 1 tsp grated ginger (optional), 1 clove garlic, minced (optional)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="a6J-bc-TQK">
+                                <rect key="frame" x="16" y="406" width="361" height="253"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7607843876" green="0.76470589639999997" blue="0.89411771299999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Make Sauce: Mix soy sauce, mirin, sugar, ginger, and garlic in a bowl.
+
+2. Cook Chicken: Heat oil in a skillet, cook chicken 4-5 minutes per side until golden and done. Set aside.
+
+3. Simmer Sauce: Pour sauce into the skillet, simmer for 1-2 minutes until thickened.
+
+4. Coat Chicken: Return chicken to skillet, coat in sauce, and cook 1-2 minutes more.
+
+5. Serve: Slice and serve over rice or veggies with extra sauce.
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6lJ-Um-6vp">
+                                <rect key="frame" x="36" y="126" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="y7M-ch-926">
+                                <rect key="frame" x="209" y="367" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Teriyaki Chicken 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="haW-wN-3gf">
+                                <rect key="frame" x="72" y="725" width="248" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Chicken_Teriyaki_Rice_Bowl_-_Kwokspots-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="pOg-pT-Uu8">
+                                <rect key="frame" x="218" y="191" width="191" height="128"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="nxP-Js-uaZ"/>
+                        <color key="backgroundColor" red="0.76037912477135738" green="0.76396430327703868" blue="0.89419586489898994" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Teriyaki Chicken" id="hgj-sC-hk8"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jeE-SW-vWe" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1447" y="670"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="kLD-sp-fn1">
+            <objects>
+                <viewController id="QM9-9o-KBl" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="eyt-6W-Jru">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" showsMenuAsPrimaryAction="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CSA-9P-Wvx">
+                                <rect key="frame" x="121" y="306" width="30" height="30"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <menu key="menu" id="4SS-8V-B3k">
+                                    <children>
+                                        <command title="Item 1" id="ZGi-C2-Yvc"/>
+                                        <command title="Item 2" id="1kU-67-Pb4"/>
+                                    </children>
+                                </menu>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Km-Pb-Mbo">
+                                <rect key="frame" x="91" y="158" width="233" height="43"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.91764706370000004" green="0.77254903320000001" blue="0.63529413940000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button" image="arrowshape.right" catalog="system"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Biriyani"/>
+                                <connections>
+                                    <segue destination="fJS-Yn-7Gi" kind="show" id="la0-Rv-mRj"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Free_Vector___Hand_drawn_chicken_biryani-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="otU-yo-WFY">
+                                <rect key="frame" x="0.0" y="134" width="151" height="87"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Dln-IF-Blc">
+                                <rect key="frame" x="91" y="242" width="233" height="43"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85490196939999996" green="0.72156864399999998" blue="0.61960786580000005" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button" image="arrowshape.right" catalog="system"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Samosa"/>
+                                <connections>
+                                    <segue destination="knz-Wi-dIu" kind="show" id="Goy-la-tfy"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HvG-lq-AX4">
+                                <rect key="frame" x="91" y="331" width="233" height="43"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.89285432450000002" green="0.70462090840000002" blue="0.58941692020000003" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button" image="arrowshape.right" catalog="system"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Dosa"/>
+                                <connections>
+                                    <segue destination="yj6-zB-XHU" kind="show" id="nij-ec-4iw"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uWf-I1-dBR">
+                                <rect key="frame" x="91" y="421" width="233" height="43"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.98039215800000001" green="0.87843137979999997" blue="0.76470589639999997" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button" image="arrowshape.right" catalog="system"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Pani puri"/>
+                                <connections>
+                                    <segue destination="6yo-QR-TMn" kind="show" id="jaG-Y1-z9z"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KmG-6n-WGO">
+                                <rect key="frame" x="91" y="517" width="233" height="43"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.98823523520000001" green="0.92941176889999999" blue="0.86666667460000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button" image="arrowshape.right" catalog="system"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Carrot Halwa"/>
+                                <connections>
+                                    <segue destination="AsT-9o-mnL" kind="show" id="cM8-oO-rcC"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Easy_Samosa_Recipe-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="Cqi-Qh-7cI">
+                                <rect key="frame" x="16" y="222" width="124" height="80"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="South_Indian_Breakfast-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="YtE-pc-Sfo">
+                                <rect key="frame" x="-23" y="302" width="189" height="91"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="d7f9d5dc-c815-4d09-9413-34e3f2599635-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="ozs-aG-cF0">
+                                <rect key="frame" x="-14" y="399" width="171" height="81"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Gajar_ka_halwa___Gajar_Halwa___Carrot_Halwa_Recipe___Easy_Carrot_Halwa_recipe_with_full_fat_milk-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="HLM-dg-LHt">
+                                <rect key="frame" x="-40" y="478" width="230" height="121"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Indian.png1-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="Ia3-ov-Ea1">
+                                <rect key="frame" x="56" y="61" width="297" height="89"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="mT2-bW-yhF"/>
+                        <color key="backgroundColor" systemColor="systemGray5Color"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="K6y-AL-cgZ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="orI-Tp-KaV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3555" y="15"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="wir-as-wdu">
+            <objects>
+                <viewController id="Pmm-uk-mqQ" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Vw0-H4-XVv">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Korean1-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="kkf-32-JAi">
+                                <rect key="frame" x="76" y="26" width="240" height="138"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3CA-Ze-Q00">
+                                <rect key="frame" x="88" y="210" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.75716213779999997" green="0.86266793829999999" blue="0.88251029719999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Kimchi"/>
+                                <connections>
+                                    <segue destination="c9N-wS-9yZ" kind="show" id="juu-a2-JUk"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iu0-NH-eMV">
+                                <rect key="frame" x="88" y="292" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.67836898859999994" green="0.78881079710000002" blue="0.81825445760000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Fried Chicken"/>
+                                <connections>
+                                    <segue destination="acZ-xp-zTa" kind="show" id="Mrp-8d-BXJ"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pdO-Hh-Ecj">
+                                <rect key="frame" x="96" y="383" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.71825520509293739" green="0.91586354201276432" blue="0.93283779089999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Tteokkboki"/>
+                                <connections>
+                                    <segue destination="cJS-8g-Xfq" kind="show" id="oYx-ur-VxH"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PFb-4z-h3I">
+                                <rect key="frame" x="88" y="474" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.79215681550000006" green="0.90588235859999999" blue="0.90588235859999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Corn Dog"/>
+                                <connections>
+                                    <segue destination="qqJ-cJ-bg0" kind="show" id="nDs-g7-hYM"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2cb-sd-sdc">
+                                <rect key="frame" x="88" y="559" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.80392158030000005" green="0.86274516580000005" blue="0.88235294819999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Tanghulu"/>
+                                <connections>
+                                    <segue destination="5ni-rj-amB" kind="show" id="fia-0X-goG"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Kimchi_Anthropology__Fermentation-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="1C5-L8-xAl">
+                                <rect key="frame" x="-19" y="172" width="187" height="104"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="チーズハットグの作り方_ホットケーキミックスとさけるチーズで_-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="vdW-lb-puZ">
+                                <rect key="frame" x="5" y="456" width="138" height="70"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Tteokbokki_-_Stir_Fried_Rice_Cakes___The_Yummy_Vegan-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="h9J-6C-TcI">
+                                <rect key="frame" x="-38" y="346" width="224" height="109"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Korean_Fried_Chicken-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="IUn-MF-D7a">
+                                <rect key="frame" x="-49" y="245" width="246" height="130"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="____-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="JeU-Ap-UiV">
+                                <rect key="frame" x="-8" y="537" width="164" height="78"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="yhw-JI-2gG"/>
+                        <color key="backgroundColor" systemColor="systemGray5Color"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="23u-Oj-bXi"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aGt-UT-S9O" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2447" y="692"/>
+        </scene>
+        <!--Biriyani-->
+        <scene sceneID="70N-jP-Mr3">
+            <objects>
+                <viewController title="Biriyani" id="fJS-Yn-7Gi" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="InS-Sz-KJC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="DtK-Ys-GeM">
+                                <rect key="frame" x="7" y="119" width="194" height="237"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.92128556969999997" green="0.77357820190000004" blue="0.63493395819999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">
+Rice: 2 cups Basmati, 4 cups water, whole spices (bay leaves, cloves, cinnamon, cardamom), salt
+
+Chicken Marinade: 500g chicken, 1 cup yogurt, 1 tbsp ginger-garlic paste, 1 tbsp chili powder, 1 tsp turmeric, garam masala, lemon juice, salt
+
+Gravy: 2 onions, 2 tbsp ghee/oil, 1 tbsp ginger-garlic paste, 2 tomatoes, 1 tsp cumin, 1 tsp coriander powder, 1 tsp garam masala, cilantro, mint, saffron (optional)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="T4J-8E-BeU">
+                                <rect key="frame" x="16" y="109" width="104" height="23"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="cmL-LB-JXz">
+                                <rect key="frame" x="7" y="402" width="361" height="354"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.92128556969999997" green="0.77357820190000004" blue="0.63493395819999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Marinate chicken: Combine chicken with yogurt, spices, and lemon juice. Let sit for 1 hour.
+
+2. Cook rice: Boil rice with whole spices and salt until 80% done. Drain.
+
+3. Make gravy: Fry onions, add ginger-garlic paste, tomatoes, and spices. Cook marinated chicken for 10 minutes, add water/broth.
+
+4. Layer Biryani: In a pot, layer chicken gravy, then rice. Add cilantro, mint, fried onions, saffron (optional).
+
+5. Dum (Steam): Seal pot and cook on low heat for 20-30 minutes.
+
+6. Serve: Fluff rice and serve with raita or salad.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LW7-Nx-eeh">
+                                <rect key="frame" x="138" y="373" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Biriyani 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="06s-ZM-J0c">
+                                <rect key="frame" x="91" y="708" width="199" height="26"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="21"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Beautifully_presented_biryani_dish_with_golden_rice_and_succulent_chicken_pieces_on_top__21902___Imaginebuddy-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="t7a-I7-WLW">
+                                <rect key="frame" x="169" y="0.0" width="279" height="334"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="yF8-pA-vlv"/>
+                        <color key="backgroundColor" red="0.92128556969999997" green="0.77357820190000004" blue="0.63493395819999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Biriyani" id="csM-sw-A9S"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Mup-Nw-wG0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3558" y="15"/>
+        </scene>
+        <!--Dosa-->
+        <scene sceneID="f5K-9x-tEW">
+            <objects>
+                <viewController id="yj6-zB-XHU" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Rcn-ej-ZOm">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="Jmg-Qm-s5a">
+                                <rect key="frame" x="191" y="140" width="202" height="226"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.89285432450000002" green="0.70462090840000002" blue="0.58941692020000003" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">For the Batter:
+
+2 cups rice
+
+½ cup urad dal (split black gram)
+
+½ tsp fenugreek seeds (optional)
+
+Water (for soaking and grinding)
+
+Salt to taste
+
+For Cooking:
+
+Oil or ghee (for greasing)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="9an-22-ZkK">
+                                <rect key="frame" x="0.0" y="374" width="387" height="358"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.89285432450000002" green="0.70462090840000002" blue="0.58941692020000003" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">
+1. Prepare the Batter:
+
+1. Soak: Wash rice and urad dal. Soak them separately for 6 hours. Add fenugreek seeds to the urad dal.
+
+2. Grind: Grind soaked urad dal to a smooth, fluffy paste. Grind rice coarsely and mix both. Add water to get a batter of pouring consistency.
+
+3. Ferment: Cover and let the batter ferment overnight or for 8-10 hours in a warm place.
+
+2. Cook the Dosa:
+
+1. Heat Pan: Heat a non-stick or cast-iron pan. Grease lightly with oil.
+
+2. Spread Batter: Pour a ladleful of batter onto the pan and spread it thinly in a circular motion.
+
+3. Cook: Drizzle oil around the edges. Cook on medium heat until the edges turn golden and crispy.
+
+4. Serve: Fold and serve hot with chutney or sambar.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LEk-Br-o0m">
+                                <rect key="frame" x="16" y="360" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="10_types_of_dosa_that_prove_South_Indian_food_is_matchless-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="Vxg-TY-Ij2">
+                                <rect key="frame" x="-35" y="163" width="240" height="128"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Homemade cripsy Dosa 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oQa-0I-8KC">
+                                <rect key="frame" x="42" y="734" width="309" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="afD-1U-Ixg">
+                                <rect key="frame" x="245" y="103" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="TUX-HH-IIk"/>
+                        <color key="backgroundColor" red="0.8928543244949495" green="0.70462090842614056" blue="0.58941692018037806" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Dosa" id="1xw-Ug-gNE"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="D0Z-VX-XfK" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3556" y="15"/>
+        </scene>
+        <!--Pani Puri-->
+        <scene sceneID="O39-jR-gRT">
+            <objects>
+                <viewController id="6yo-QR-TMn" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Bps-Pa-yGS">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="3e87095b-c289-47c3-8f10-fabe10754739-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="9zE-F8-S0m">
+                                <rect key="frame" x="188" y="90" width="278" height="201"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Levitation_Pani_Puri_Or_Golgappa_Illustration_Logo-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="IRW-0q-Vqq">
+                                <rect key="frame" x="-60" y="358" width="247" height="235"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="Sgk-NM-VQ1">
+                                <rect key="frame" x="6" y="132" width="231" height="212"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="1" green="0.88042913469999995" blue="0.76287477209999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">Puris: Store-bought or homemade (1 cup semolina, water, oil for frying)
+
+Pani: Mint, coriander, green chilies, tamarind, cumin powder, chaat masala, water, salt
+
+Filling: Boiled potatoes, chickpeas, red chili powder, chaat masala, salt
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="p5b-zz-RXD">
+                                <rect key="frame" x="16" y="96" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AS2-5F-huf">
+                                <rect key="frame" x="188" y="330" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="wAw-Ue-IEX">
+                                <rect key="frame" x="117" y="352" width="276" height="246"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="1" green="0.88042913469999995" blue="0.76287477209999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Make the Puris:
+
+1. Mix semolina, flour, baking soda, and water to form a stiff dough. Let it rest for 20 minutes.
+
+2. Roll small portions into thin circles. Deep fry in hot oil until puffed and golden. Set aside.
+
+2. Prepare the Pani:
+
+1. Blend mint, coriander, green chilies, ginger, and tamarind pulp into a paste.
+
+2. Mix the paste with chilled water, cumin powder, chaat masala, and salt. Chill in the fridge.
+
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="o4U-7m-YQ6">
+                                <rect key="frame" x="16" y="590" width="370" height="172"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="1" green="0.88042913469999995" blue="0.76287477209999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">3. Prepare the Filling:
+
+1. Combine mashed potatoes, chickpeas, red chili powder, chaat masala, and salt.
+
+4. Assemble the Pani Puri:
+
+1. Crack a small hole in each puri.
+
+2. Fill with the potato-chickpea mixture, then pour in the flavored water</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Pani Puri 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9jm-Ft-Ae4">
+                                <rect key="frame" x="171" y="770" width="188" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="YHP-bY-bYg"/>
+                        <color key="backgroundColor" red="1" green="0.88042913471106865" blue="0.76287477210886623" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Pani Puri" id="yam-pv-cSX"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="oIg-OC-4Q3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3556" y="15"/>
+        </scene>
+        <!--Samosa-->
+        <scene sceneID="GUI-AL-WPr">
+            <objects>
+                <viewController title="Samosa" id="knz-Wi-dIu" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7Ch-SI-r9l">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Indian_Street_Food_Samosa_Vector_Flat_Design_in_Adobe_illustrator-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="WTm-hf-1cg">
+                                <rect key="frame" x="-81" y="378" width="300" height="322"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85217408459999999" green="0.7206254674" blue="0.61825714529999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="NG9-Qh-8ZN">
+                                <rect key="frame" x="16" y="151" width="169" height="299"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85217408459999999" green="0.7206254674" blue="0.61825714529999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">For the Dough: 2 cups all-purpose flour, 4 tbsp oil, water, salt
+
+For the Filling: 3-4 boiled potatoes, 1 cup peas, 2 tbsp oil, 1 tsp cumin seeds, 1 tsp ginger-garlic paste, 1 tsp garam masala, 1 tsp red chili powder, salt</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Samosa-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="G0d-EI-ymO">
+                                <rect key="frame" x="142" y="103" width="329" height="275"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gns-cY-dWK">
+                                <rect key="frame" x="22" y="116" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="ITI-Lw-XDU">
+                                <rect key="frame" x="142" y="399" width="240" height="316"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85217408459999999" green="0.7206254674" blue="0.61825714529999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Make the Dough: Mix flour, oil, and salt, then add water to make a soft dough. Set aside.
+
+2. Prepare the Filling: Heat oil, add cumin seeds, ginger-garlic paste, and spices. Mix in boiled potatoes and peas, season with salt.
+
+3. Shape the Samosas: Roll dough into small balls, flatten, and cut into triangles. Fill with the mixture.
+
+4. Fry: Heat oil in a pan, fry samosas until golden brown.
+
+5. Serve: Enjoy hot with chutney or yogurt.
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Samosa😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uk4-3R-KAt">
+                                <rect key="frame" x="37" y="745" width="192" height="24"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lQT-nb-mjb">
+                                <rect key="frame" x="209" y="370" width="106" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="F1Q-hU-rdK"/>
+                        <color key="backgroundColor" red="0.85217408459999999" green="0.7206254674" blue="0.61825714529999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Samosa" id="5Am-Mj-BRx"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gS4-bI-zIz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3556" y="15"/>
+        </scene>
+        <!--Carrot Halwa-->
+        <scene sceneID="S2w-Ni-NU6">
+            <objects>
+                <viewController id="AsT-9o-mnL" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HQu-LI-N74">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="9TC-Og-dNY">
+                                <rect key="frame" x="177" y="139" width="216" height="251"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.98823523520000001" green="0.92941176889999999" blue="0.86666667460000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">4-5 medium carrots (grated)
+
+1 cup full-fat milk
+
+½ cup sugar (adjust to taste)
+
+2 tbsp ghee (clarified butter)
+
+¼ cup chopped nuts (cashews, almonds, pistachios)
+
+1-2 cardamom pods (optional)
+
+A pinch of saffron (optional)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Carrot_Halwa__Gajar_Halwa___Instant_Pot_Recipe___Indian_Ambrosia-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="H9k-yL-PBc">
+                                <rect key="frame" x="-93" y="130" width="356" height="251"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="A1I-uC-Du1">
+                                <rect key="frame" x="16" y="428" width="367" height="261"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.98823523520000001" green="0.92941176889999999" blue="0.86666667460000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Cook Carrots: In a pan, heat ghee and sauté grated carrots for 2-3 minutes.
+
+2. Add Milk: Pour in milk and cook on medium heat until the milk is absorbed and carrots are tender.
+
+3. Add Sugar: Stir in sugar and cook for 5-10 minutes, allowing it to melt and thicken.
+
+4. Flavor: Add cardamom and saffron (if using). Cook until the halwa reaches a pudding-like consistency.
+
+5. Garnish: Top with chopped nuts and serve hot.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Pyu-YR-kUT">
+                                <rect key="frame" x="22" y="389" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your carrot halwa 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kwv-Et-8h0">
+                                <rect key="frame" x="37" y="729" width="226" height="23"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HCz-KI-Fsg">
+                                <rect key="frame" x="190" y="110" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="pH0-IE-JFI"/>
+                        <color key="backgroundColor" red="1" green="0.93095316194572386" blue="0.86655214601334496" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Carrot Halwa" id="5bH-q4-Xhj"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="35a-XZ-yIX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3556" y="15"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="iVA-Nk-XLW">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Uax-5v-HKj" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="hnN-LP-p4j">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="0ev-Fg-nyY"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1M6-Qp-YNx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1017.5572519083969" y="10.563380281690142"/>
+        </scene>
+        <!--Ramen-->
+        <scene sceneID="MtH-wh-uDZ">
+            <objects>
+                <viewController id="20j-Ky-KwU" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Y7D-Qk-yn8">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Traditional_Japanese_Hobbies_To_Pick_Up-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="OSm-1T-Jky">
+                                <rect key="frame" x="-17" y="301" width="148" height="170"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="XBo-jO-sMg">
+                                <rect key="frame" x="21" y="153" width="356" height="166"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85530248289999999" green="0.87673498709999997" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">Broth: 4 cups chicken or vegetable stock, 2 tbsp soy sauce, 1 tbsp miso paste, 1 tsp sesame oil, garlic, and ginger.
+
+Noodles: Ramen noodles (fresh or instant).
+
+Toppings: Soft-boiled eggs, sliced pork (chashu), green onions, nori, mushrooms, spinach, corn, or bamboo shoots.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="O1c-fu-G7c">
+                                <rect key="frame" x="139" y="346" width="238" height="196"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85530248289999999" green="0.87673498709999997" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Make Broth: Simmer stock with soy sauce, miso, sesame oil, garlic, and ginger for 10-15 minutes.
+
+2. Cook Noodles: Boil ramen noodles per package instructions. Drain.
+
+3. Assemble: Place noodles in a bowl, pour hot broth over, and add desired toppings.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="b5V-3l-Ekt">
+                                <rect key="frame" x="10" y="124" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uvf-0B-PLA">
+                                <rect key="frame" x="192" y="317" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="EyR-79-c92">
+                                <rect key="frame" x="16" y="550" width="346" height="181"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85530248289999999" green="0.87673498709999997" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">For the toppings (customizable):
+
+2 soft-boiled eggs (marinated in soy sauce if desired)
+
+Sliced green onions
+
+Nori (seaweed sheets)
+
+Mushrooms (shiitake or other types), sautéed if desired
+
+Sweet corn kernels
+
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Ramen 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oPi-kV-SLn">
+                                <rect key="frame" x="161" y="775" width="173" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="XdS-tt-nR8"/>
+                        <color key="backgroundColor" red="0.85530248286582466" green="0.87673498714194353" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Ramen" id="IOr-1s-bwd"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="PwI-lg-CBV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1448" y="670"/>
+        </scene>
+        <!--Sushi-->
+        <scene sceneID="zor-GP-81T">
+            <objects>
+                <viewController id="9sD-HR-cCQ" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qXS-yT-aYu">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="AMA_Sushi_Menu___Food_Photography-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="jiF-c1-O8G">
+                                <rect key="frame" x="224" y="133" width="212" height="211"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Crunchy_Roll_Sushi_Recipe-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="AxS-Bj-1gn">
+                                <rect key="frame" x="261" y="454" width="145" height="180"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2qG-r7-y1F">
+                                <rect key="frame" x="16" y="133" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="HTv-z5-HLF">
+                                <rect key="frame" x="13" y="162" width="240" height="240"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.84524982989999997" green="0.86101421089999997" blue="0.93283779089999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">Sushi Rice: 2 cups rice, 2.5 cups water, ¼ cup rice vinegar, 2 tbsp sugar, 1 tsp salt.
+
+Nori (Seaweed): Sheets for rolling.
+
+Fillings: Fresh fish (salmon, tuna), cooked shrimp, cucumber, avocado, crab sticks, etc.
+
+Optional: Soy sauce, pickled ginger, wasabi.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="ZyB-oh-TRV">
+                                <rect key="frame" x="13" y="454" width="240" height="266"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.84524982989999997" green="0.86101421089999997" blue="0.93283779089999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Cook Rice: Rinse, cook, and mix with rice vinegar, sugar, and salt. Let cool.
+
+2. Prepare Fillings: Slice fish, veggies, or other toppings into thin strips.
+
+3. Roll Sushi: Place nori shiny side down on a bamboo mat, spread rice thinly, add fillings, and roll tightly.
+
+4. Slice: Cut into bite-sized pieces with a sharp knife.
+
+5. Serve: Pair with soy sauce, wasabi, and ginger.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="R3p-Tw-zlP">
+                                <rect key="frame" x="41" y="416" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Sushi 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hqv-sE-mpq">
+                                <rect key="frame" x="202" y="757" width="161" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="AvV-2J-RRW"/>
+                        <color key="backgroundColor" red="0.84524982994569686" green="0.86101421094899877" blue="0.93283779091305208" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Sushi" id="sSY-8h-H7E"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ArY-lz-ClV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1447" y="670"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="WQF-pj-dZj">
+            <objects>
+                <viewController id="rKV-i8-l4w" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="9qn-zK-bof">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Japanese1-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="ZoD-1w-f4p">
+                                <rect key="frame" x="62" y="33" width="290" height="148"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XRy-Bn-J8D">
+                                <rect key="frame" x="95" y="224" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.84524982989999997" green="0.86101421089999997" blue="0.93283779089999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Sushi"/>
+                                <connections>
+                                    <segue destination="9sD-HR-cCQ" kind="show" id="L22-2Z-H7A"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wV6-w7-SiZ">
+                                <rect key="frame" x="84" y="393" width="271" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.78609848049999997" green="0.78791237079999998" blue="0.91985641470000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Hanami Dango"/>
+                                <connections>
+                                    <segue destination="JYx-xM-LJE" kind="show" id="lAD-H0-Ppy"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ICs-Ga-dQg">
+                                <rect key="frame" x="92" y="308" width="262" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.85530248289999999" green="0.87673498709999997" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Ramen"/>
+                                <connections>
+                                    <segue destination="20j-Ky-KwU" kind="show" id="4ki-ue-1JI"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XOs-xn-XhA">
+                                <rect key="frame" x="95" y="483" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7756266544" green="0.74579439290000005" blue="0.90715123789999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Onigiri"/>
+                                <connections>
+                                    <segue destination="ANx-aL-9eu" kind="show" id="cdl-dv-ya0"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gyq-UM-zk8">
+                                <rect key="frame" x="95" y="565" width="257" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7607843876" green="0.76470589639999997" blue="0.89411771299999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Teriyaki Chicken"/>
+                                <connections>
+                                    <segue destination="uAj-Kk-g88" kind="show" id="6Yj-AY-UIy"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Easy_Sweet_Potato_Sushi__Vegan___1_-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="qZw-SK-pUV">
+                                <rect key="frame" x="16" y="203" width="107" height="72"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Tonkotsu_Ramen-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="hRu-Y0-gWF">
+                                <rect key="frame" x="-50" y="255" width="239" height="118"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="_Onigiri__by_Stocksy_Contributor__Nataša_Mandić_-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="bfn-A9-2ji">
+                                <rect key="frame" x="-7" y="423" width="169" height="155"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Recette___les_Hanami_Dango__ces_petites_merveilles_-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="S0W-Gw-Urc">
+                                <rect key="frame" x="25" y="364" width="89" height="92"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Chicken_Teriyaki_Rice_Bowl-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="44B-VP-oob">
+                                <rect key="frame" x="-7" y="526" width="194" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="9tG-WE-bFC"/>
+                        <color key="backgroundColor" systemColor="systemGray5Color"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="kNh-h7-xim"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="8hd-Cj-WEy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1447" y="670"/>
+        </scene>
+        <!--Hanami Dango-->
+        <scene sceneID="zHt-Lb-bcY">
+            <objects>
+                <viewController id="JYx-xM-LJE" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="igw-RU-j9L">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Hanami_Dango__1_-removebg-preview (1)" translatesAutoresizingMaskIntoConstraints="NO" id="X4I-Dr-dLy">
+                                <rect key="frame" x="230" y="87" width="199" height="283"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="pYa-Z1-7lK">
+                                <rect key="frame" x="16" y="153" width="220" height="228"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.78609848049999997" green="0.78791237079999998" blue="0.91985641470000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1 cup sweet rice flour (shiratamako)
+
+1/4 cup sugar
+
+1/2 cup water (adjust as needed)
+
+Food coloring (pink, green, or other colors)
+
+Wooden skewers</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="o4D-jx-G7A">
+                                <rect key="frame" x="137" y="407" width="240" height="213"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.78609848049999997" green="0.78791237079999998" blue="0.91985641470000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Make dough: Mix rice flour, sugar, and water until a smooth dough forms.
+
+2. Divide and color: Split the dough into three portions and add food coloring to each (pink, green, and white).
+
+3. Shape: Roll each portion into small balls and thread them onto skewers (3 balls per skewer).</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zMK-QK-ugi">
+                                <rect key="frame" x="30" y="117" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zen-YE-R2J">
+                                <rect key="frame" x="250" y="378" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="8kW-kF-oED">
+                                <rect key="frame" x="2" y="617" width="375" height="111"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.78609848049999997" green="0.78791237079999998" blue="0.91985641470000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">4. Boil: Boil the skewers in water for 5-7 minutes until the dumplings float.
+
+5. Cool: Remove from water and cool before serving.
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Hanami Dango 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ieh-qB-RgI">
+                                <rect key="frame" x="71" y="751" width="236" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Hanami_Dango-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="c5j-f4-d5F">
+                                <rect key="frame" x="-51" y="407" width="208" height="179"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="JMV-Nk-0gY"/>
+                        <color key="backgroundColor" red="0.78609848054851106" green="0.7879123708467235" blue="0.91985641465042578" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Hanami Dango" id="SPE-cm-bZb"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yai-EB-yhb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1447" y="670"/>
+        </scene>
+        <!--Onigiri-->
+        <scene sceneID="nut-6B-U85">
+            <objects>
+                <viewController id="ANx-aL-9eu" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="p1H-wO-SRU">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="62a603a9-c03c-4d36-a671-e17be96b8166-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="qOC-oj-dKA">
+                                <rect key="frame" x="203" y="134" width="233" height="175"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="ayq-2J-MKq">
+                                <rect key="frame" x="16" y="163" width="188" height="224"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7756266544" green="0.74579439290000005" blue="0.90715123789999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">For the Onigiri:
+
+2 cups Japanese short-grain rice
+
+2½ cups water (for cooking rice)
+
+½ tsp salt (for seasoning rice)
+
+4-6 sheets nori (seaweed), cut into strips (optional)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Cơm_nắm_Nhật_Bản_____-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="SUR-Je-CEn">
+                                <rect key="frame" x="-70" y="453" width="264" height="142"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="2su-kq-xrJ">
+                                <rect key="frame" x="137" y="411" width="240" height="227"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7756266544" green="0.74579439290000005" blue="0.90715123789999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Cook Rice: Rinse rice, cook with water, and let it rest. Season with salt.
+
+2. Prepare Fillings: Choose and prep small portions of your desired filling.
+
+3. Shape Onigiri: Wet hands, salt lightly, and shape rice into a ball or triangle, adding filling in the center.
+
+4. Add Nori: Wrap with nori or place it on one side (optional).
+
+5. Serve: Garnish with sesame seeds or furikake if desired.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hgv-ax-qKj">
+                                <rect key="frame" x="22" y="134" width="94" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3w4-nO-U1o">
+                                <rect key="frame" x="270" y="382" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="WDO-yJ-2Qh">
+                                <rect key="frame" x="16" y="664" width="152" height="65"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.7756266544" green="0.74579439290000005" blue="0.90715123789999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">Sesame seeds
+
+Furikake (rice seasoning)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Onigiri 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RmY-iT-A5R">
+                                <rect key="frame" x="182" y="725" width="170" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Optional Garnishes" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6Gc-S1-lSs">
+                                <rect key="frame" x="22" y="652" width="119" height="16"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="QWh-bL-vHC"/>
+                        <color key="backgroundColor" red="0.77562665441170597" green="0.74579439289469496" blue="0.90715123788274898" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Onigiri" id="KeI-3H-I4f"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="h4c-YR-yan" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1447" y="670"/>
+        </scene>
+        <!--Tteokbokki-->
+        <scene sceneID="Y7N-Qp-qRo">
+            <objects>
+                <viewController id="cJS-8g-Xfq" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ReK-pR-bzt">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Korean_Minimalist_Dark_Food_Poster_Bundle_Digital_Download__1_-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="x9M-JI-HM9">
+                                <rect key="frame" x="-129" y="450" width="384" height="231"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Spicy_Tteokbokki-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="wdb-Ey-Wa5">
+                                <rect key="frame" x="260" y="138" width="148" height="169"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="ztv-GQ-Xxs">
+                                <rect key="frame" x="0.0" y="129" width="265" height="296"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.67450982329999998" green="0.84705877299999999" blue="0.86274516580000005" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">2 cups rice cakes (tteok)
+
+2 cups water
+
+1 tablespoon gochujang (Korean chili paste)
+
+1 tablespoon gochugaru (Korean chili flakes)
+
+1 tablespoon soy sauce
+
+1 tablespoon sugar
+
+1/2 teaspoon minced garlic
+
+1/2 onion, sliced
+
+1 boiled egg (optional)
+
+Green onions (for garnish)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="7I5-x6-atS">
+                                <rect key="frame" x="120" y="450" width="257" height="279"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.67450982329999998" green="0.84705877299999999" blue="0.86274516580000005" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Boil rice cakes: In a pot, bring water to a boil and add rice cakes. Cook for 5-7 minutes until soft.
+
+2. Make sauce: In a separate bowl, mix gochujang, gochugaru, soy sauce, sugar, and garlic.
+
+3. Cook: Add the sauce and onions to the pot with rice cakes. Stir and simmer for 5-10 minutes, until thickened.
+
+4. Serve: Top with boiled egg and garnish with green onions.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hwI-H4-QzE">
+                                <rect key="frame" x="16" y="96" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="axd-03-Il1">
+                                <rect key="frame" x="192" y="427" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your spicy Tteokbokki😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZuQ-3Q-L8X">
+                                <rect key="frame" x="57" y="763" width="248" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="wxk-KS-hdZ"/>
+                        <color key="backgroundColor" red="0.67450982329999998" green="0.84705877299999999" blue="0.86274516580000005" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Tteokbokki" id="Mhb-RV-7yV"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fjH-uI-BK1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2447" y="692"/>
+        </scene>
+        <!--Tanghulu-->
+        <scene sceneID="KZC-OD-0GU">
+            <objects>
+                <viewController id="5ni-rj-amB" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="duF-vh-7fz">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="230524___xikers_TALK-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="kNd-W7-bIB">
+                                <rect key="frame" x="-79" y="214" width="269" height="165"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="jNU-uu-miK">
+                                <rect key="frame" x="130" y="167" width="240" height="185"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.80397126620000003" green="0.86558258300000002" blue="0.88338462750000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">10-12 small fruits (grapes, strawberries, or hawthorn berries)
+
+1 cup sugar
+
+1/4 cup water
+
+1 tablespoon corn syrup (optional)
+
+Wooden skewers
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LPK-R8-ia5">
+                                <rect key="frame" x="189" y="128" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zgi-C0-e8h">
+                                <rect key="frame" x="59" y="416" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="bzF-1h-v8i">
+                                <rect key="frame" x="22" y="445" width="348" height="233"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.80397126620000003" green="0.86558258300000002" blue="0.88338462750000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Prepare fruit: Skewer the fruit onto wooden sticks.
+
+2. Make syrup: In a pot, combine sugar, water, and corn syrup. Heat over medium heat until the sugar dissolves and the syrup reaches 300°F (hard crack stage).
+
+3. Coat fruit: Dip the skewered fruit into the hot syrup, coating evenly.
+
+4. Cool: Place the coated fruit on parchment paper to cool and harden.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your crispy and sweet Tanghulu😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hXN-OA-Uzd">
+                                <rect key="frame" x="44" y="733" width="326" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="noF-OI-FvV"/>
+                        <color key="backgroundColor" red="0.80397126621851578" green="0.86558258295979118" blue="0.88338462752525249" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Tanghulu" id="Mye-Lv-008"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Jbw-CS-YhC" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2447" y="692"/>
+        </scene>
+        <!--Kimchi-->
+        <scene sceneID="91B-GL-09G">
+            <objects>
+                <viewController id="c9N-wS-9yZ" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="69u-82-DzD">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Homemade_Korean_Vegan_Kimchi_-_My_Eclectic_Bites-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="NuZ-35-MUo">
+                                <rect key="frame" x="256" y="181" width="174" height="152"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Homemade_Vegan_Kimchi-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="2qX-ZX-isO">
+                                <rect key="frame" x="-29" y="490" width="166" height="165"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="hWK-m1-Fim">
+                                <rect key="frame" x="8" y="114" width="285" height="359"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.75716213779999997" green="0.86266793829999999" blue="0.88251029719999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">
+1 large Napa cabbage
+
+1/4 cup (60g) coarse sea salt or kosher salt
+
+4 cups water
+
+1 large Korean radish (or daikon), julienned (optional)
+
+4-5 green onions, chopped
+
+Seasoning Paste:
+
+1/2 cup (120g) Korean chili powder (gochugaru)
+
+6 cloves garlic, minced
+
+1-inch piece of ginger, minced
+
+2-3 tablespoons fish sauce or soy sauce (for vegetarian kimchi)
+
+1-2 tablespoons salted shrimp (optional)
+
+1 tablespoon sugar
+
+1 small apple or pear, grated (optional for sweetness)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="10"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UBO-JB-g9E">
+                                <rect key="frame" x="16" y="93" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sRF-eb-WZj">
+                                <rect key="frame" x="256" y="458" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="GXH-wq-Cj6">
+                                <rect key="frame" x="103" y="481" width="274" height="231"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.75716213779999997" green="0.86266793829999999" blue="0.88251029719999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Salt the cabbage: Chop cabbage, mix with salt, and let it sit in water for 2-4 hours.
+
+2. Make paste: Blend chili flakes, garlic, ginger, fish sauce, and sugar into a thick paste.
+
+3. Mix: Rinse cabbage, add radish and green onions, and coat with the paste.
+
+4. Ferment: Pack into jars, leave at room temp for 1-2 days, then refrigerate.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Homemade Kimchi 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6Ev-KS-jwG">
+                                <rect key="frame" x="23" y="745" width="270" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="I24-GE-zDS"/>
+                        <color key="backgroundColor" red="0.75716213779466124" green="0.86266793826428967" blue="0.88251029722618335" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Kimchi" id="ECY-dp-aSp"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dxa-q7-HND" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2447" y="692"/>
+        </scene>
+        <!--Corn Dog-->
+        <scene sceneID="Gw6-Hu-3dR">
+            <objects>
+                <viewController id="qqJ-cJ-bg0" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="h4O-Xk-tLr">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Cheese_Corn_Dog-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="1zq-3D-k6o">
+                                <rect key="frame" x="227" y="495" width="240" height="139"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="right" translatesAutoresizingMaskIntoConstraints="NO" id="w2o-b3-7Q2">
+                                <rect key="frame" x="187" y="127" width="190" height="289"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.79215681550000006" green="0.90588235859999999" blue="0.90588235859999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">4 hot dogs
+
+1 cup all-purpose flour
+
+1/2 cup cornmeal
+
+1 tablespoon sugar
+
+1 teaspoon baking powder
+
+1/2 teaspoon salt
+
+1 egg
+
+1 cup milk
+
+1/2 teaspoon mustard (optional)
+
+Wooden skewers
+
+Vegetable oil (for frying)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="11"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="wv0-y1-GNw">
+                                <rect key="frame" x="16" y="453" width="261" height="300"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.79215681550000006" green="0.90588235859999999" blue="0.90588235859999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Prepare hot dogs: Insert wooden skewers into each hot dog.
+
+2. Make batter: Mix flour, cornmeal, sugar, baking powder, salt, egg, milk, and mustard (optional) into a smooth batter.
+
+3. Heat oil: Heat oil in a deep pan or fryer to 350°F (175°C).
+
+4. Dip and fry: Dip each hot dog into the batter, coating evenly. Fry in hot oil for 3-4 minutes until golden brown.
+
+5. Serve: Drain on paper towels and serve with mustard or ketchup.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d7v-Wk-sVE">
+                                <rect key="frame" x="274" y="89" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Amv-ui-0OG">
+                                <rect key="frame" x="24" y="424" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="hk-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="miq-Tm-MyK">
+                                <rect key="frame" x="-19" y="170" width="255" height="173"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ODA-WK-HXn"/>
+                        <color key="backgroundColor" red="0.7934458913077721" green="0.905165759636129" blue="0.90725615530303028" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Corn Dog" id="k9K-pG-WoS"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Tot-tE-BPN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2447" y="692"/>
+        </scene>
+        <!--Fried Chicken-->
+        <scene sceneID="VWI-L1-e1n">
+            <objects>
+                <viewController id="acZ-xp-zTa" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="DwM-05-mcT">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Korean_Spicy_Chicken_-_Khin_s_Kitchen___Korean_Fried_Chicken-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="wAs-0Y-SGI">
+                                <rect key="frame" x="-76" y="223" width="266" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="Bro-Oi-8dU">
+                                <rect key="frame" x="124" y="136" width="263" height="279"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.67836898859999994" green="0.78881079710000002" blue="0.81825445760000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">4 chicken pieces (drumsticks, thighs, or breasts)
+
+1 cup all-purpose flour
+
+1 teaspoon salt
+
+1 teaspoon pepper
+
+1 teaspoon garlic powder
+
+1 teaspoon paprika
+
+1 teaspoon onion powder
+
+1/2 teaspoon cayenne pepper (optional, for spice)
+
+1 cup buttermilk (or regular milk)
+
+1 egg
+
+Vegetable oil (for frying)</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="10"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ingredients" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zK1-Nd-FlY">
+                                <rect key="frame" x="175" y="103" width="94" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Instructions" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gz1-N1-Bn7">
+                                <rect key="frame" x="8" y="404" width="99" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Enjoy your Fried Chicken 😋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Kk-M9-SQv">
+                                <rect key="frame" x="87" y="768" width="228" height="22"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="italicSystem" pointSize="18"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="oLD-DA-Hom">
+                                <rect key="frame" x="26" y="433" width="340" height="310"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.67836898859999994" green="0.78881079710000002" blue="0.81825445760000004" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <string key="text">1. Prep chicken: Pat the chicken pieces dry with paper towels.
+
+2. Season flour: In a bowl, mix flour, salt, pepper, garlic powder, paprika, onion powder, and cayenne.
+
+3. Coat chicken: Dip the chicken into buttermilk, then coat with the seasoned flour mixture. Press lightly to adhere the coating.
+
+4. Heat oil: In a deep pan or skillet, heat oil to 350°F (175°C).
+
+5. Fry chicken: Fry the chicken in batches for 12-15 minutes, turning occasionally, until golden brown and cooked through (internal temperature should reach 165°F/74°C).
+
+6. Drain: Remove the chicken and place it on paper towels to drain excess oil.</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Sh7-gj-EpZ"/>
+                        <color key="backgroundColor" red="0.67836898863665007" green="0.78881079707102963" blue="0.81825445757971871" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Fried Chicken" id="Mp5-NK-NeQ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CQo-pD-x9u" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2448" y="692"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="10_types_of_dosa_that_prove_South_Indian_food_is_matchless-removebg-preview" width="577" height="433"/>
+        <image name="230524___xikers_TALK-removebg-preview" width="444" height="562"/>
+        <image name="3e87095b-c289-47c3-8f10-fabe10754739-removebg-preview" width="447" height="559"/>
+        <image name="62a603a9-c03c-4d36-a671-e17be96b8166-removebg-preview" width="500" height="500"/>
+        <image name="AMA_Sushi_Menu___Food_Photography-removebg-preview" width="433" height="577"/>
+        <image name="Beautifully_presented_biryani_dish_with_golden_rice_and_succulent_chicken_pieces_on_top__21902___Imaginebuddy-removebg-preview" width="408" height="612"/>
+        <image name="Carrot_Halwa__Gajar_Halwa___Instant_Pot_Recipe___Indian_Ambrosia-removebg-preview" width="409" height="610"/>
+        <image name="Cheese_Corn_Dog-removebg-preview" width="500" height="500"/>
+        <image name="Chicken_Teriyaki_Rice_Bowl-removebg-preview" width="500" height="500"/>
+        <image name="Chicken_Teriyaki_Rice_Bowl_-_Kwokspots-removebg-preview" width="547" height="456"/>
+        <image name="Cơm_nắm_Nhật_Bản_____-removebg-preview" width="500" height="500"/>
+        <image name="Crunchy_Roll_Sushi_Recipe-removebg-preview" width="408" height="612"/>
+        <image name="Easy_Samosa_Recipe-removebg-preview" width="500" height="500"/>
+        <image name="Easy_Sweet_Potato_Sushi__Vegan___1_-removebg-preview" width="500" height="500"/>
+        <image name="Food_bank-removebg-preview" width="500" height="500"/>
+        <image name="Free_Vector___Hand_drawn_chicken_biryani-removebg-preview" width="499" height="499"/>
+        <image name="Gajar_ka_halwa___Gajar_Halwa___Carrot_Halwa_Recipe___Easy_Carrot_Halwa_recipe_with_full_fat_milk-removebg-preview" width="433" height="577"/>
+        <image name="Hanami_Dango-removebg-preview" width="500" height="500"/>
+        <image name="Hanami_Dango__1_-removebg-preview (1)" width="408" height="612"/>
+        <image name="Homemade_Korean_Vegan_Kimchi_-_My_Eclectic_Bites-removebg-preview" width="408" height="612"/>
+        <image name="Homemade_Vegan_Kimchi-removebg-preview" width="408" height="612"/>
+        <image name="Indian.png1-removebg-preview" width="500" height="500"/>
+        <image name="Indian_Street_Food_Samosa_Vector_Flat_Design_in_Adobe_illustrator-removebg-preview" width="577" height="433"/>
+        <image name="Japanese1-removebg-preview" width="500" height="500"/>
+        <image name="Kimchi_Anthropology__Fermentation-removebg-preview" width="447" height="559"/>
+        <image name="Korean1-removebg-preview" width="500" height="500"/>
+        <image name="Korean_Fried_Chicken-removebg-preview" width="408" height="611"/>
+        <image name="Korean_Minimalist_Dark_Food_Poster_Bundle_Digital_Download__1_-removebg-preview" width="420" height="594"/>
+        <image name="Korean_Spicy_Chicken_-_Khin_s_Kitchen___Korean_Fried_Chicken-removebg-preview" width="422" height="591"/>
+        <image name="Levitation_Pani_Puri_Or_Golgappa_Illustration_Logo-removebg-preview" width="500" height="500"/>
+        <image name="Organic_food_house_logo_vector_image_on_VectorStock-removebg-preview" width="236" height="268"/>
+        <image name="Recette___les_Hanami_Dango__ces_petites_merveilles_-removebg-preview" width="500" height="500"/>
+        <image name="Samosa-removebg-preview" width="408" height="612"/>
+        <image name="South_Indian_Breakfast-removebg-preview" width="448" height="557"/>
+        <image name="Spicy_Tteokbokki-removebg-preview" width="433" height="576"/>
+        <image name="Tonkotsu_Ramen-removebg-preview" width="408" height="612"/>
+        <image name="Traditional_Japanese_Hobbies_To_Pick_Up-removebg-preview" width="408" height="612"/>
+        <image name="Tteokbokki_-_Stir_Fried_Rice_Cakes___The_Yummy_Vegan-removebg-preview" width="447" height="559"/>
+        <image name="_Onigiri__by_Stocksy_Contributor__Nataša_Mandić_-removebg-preview" width="408" height="612"/>
+        <image name="____-removebg-preview" width="500" height="500"/>
+        <image name="arrowshape.right" catalog="system" width="32" height="32"/>
+        <image name="d7f9d5dc-c815-4d09-9413-34e3f2599635-removebg-preview" width="500" height="500"/>
+        <image name="hk-removebg-preview" width="460" height="543"/>
+        <image name="チーズハットグの作り方_ホットケーキミックスとさけるチーズで_-removebg-preview" width="577" height="433"/>
+        <systemColor name="labelColor">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGray5Color">
+            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

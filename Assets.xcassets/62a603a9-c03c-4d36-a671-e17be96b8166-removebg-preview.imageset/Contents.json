@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "62a603a9-c03c-4d36-a671-e17be96b8166-removebg-preview.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

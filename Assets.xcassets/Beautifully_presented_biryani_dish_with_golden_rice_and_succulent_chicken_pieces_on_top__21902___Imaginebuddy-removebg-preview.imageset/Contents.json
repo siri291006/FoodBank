@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "Beautifully_presented_biryani_dish_with_golden_rice_and_succulent_chicken_pieces_on_top__21902___Imaginebuddy-removebg-preview.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
